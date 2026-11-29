@@ -116,6 +116,8 @@ export const OPEN_SOURCE_COPY = {
         title: "song2mv",
         href: "https://github.com/yongjip/song2mv",
         status: "Alpha",
+        workId: "song2mv",
+        workLabel: "Watch 2D and 3D examples",
         description:
           "Aligns audio and lyrics to a beat grid and exports LRC, SRT, and word timings. Video rendering is experimental.",
       },
@@ -148,6 +150,8 @@ export const OPEN_SOURCE_COPY = {
         title: "song2mv",
         href: "https://github.com/yongjip/song2mv",
         status: "알파",
+        workId: "song2mv",
+        workLabel: "2D·3D 샘플 영상 보기",
         description:
           "음원과 가사를 비트에 맞춰 LRC·SRT와 단어별 타이밍을 만듭니다. 영상 렌더링은 실험 단계입니다.",
       },

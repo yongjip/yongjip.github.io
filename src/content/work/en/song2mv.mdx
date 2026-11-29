@@ -1,0 +1,64 @@
+---
+id: song2mv
+lang: en
+title: "Building song2mv for Beat-Synced Music Videos"
+shortTitle: song2mv
+description: "An open-source tool for aligning lyrics to music, illustrated with Oddfini music videos made in 2D and 3D."
+summary: "I built song2mv to give coding agents a shared beat grid and lyric timing for music videos."
+kind: work
+featured: false
+order: 4.5
+related:
+  - mergetrain
+status: "Open source · Alpha"
+scope: "Beat detection and lyric timing for code-drawn 2D and Blender 3D animation."
+publishedAt: "2026-11-30"
+updatedAt: "2026-11-30"
+facts:
+  - label: Tool
+    value: "Python CLI"
+  - label: Outputs
+    value: "LRC, SRT, and word-timed JSON"
+resultSummary: "2D cartoon and 3D animation"
+---
+
+import DetailItem from "../../../components/content/DetailItem.astro";
+import DetailSection from "../../../components/content/DetailSection.astro";
+import DetailStack from "../../../components/content/DetailStack.astro";
+import YouTubeVideo from "../../../components/content/YouTubeVideo.astro";
+
+<DetailSection label="Overview" title="From a song to timed scenes">
+  <p class="detail-intro">song2mv aligns the lyrics to the audio and builds a beat grid. The timing files let me line up captions, cuts, and character actions with the music.</p>
+</DetailSection>
+
+<DetailSection id="examples" label="Results" title="2D and 3D music videos" intro="Both songs were made with Suno. The players connect to YouTube when loaded.">
+  <DetailStack>
+    <DetailItem title="2D · You’re Fired, Kokko!">
+      <p>A code-drawn cartoon about a rooster who loses his job and takes one on Mars.</p>
+      <YouTubeVideo id="1pokLpJYI18" title="2D · You’re Fired, Kokko!" watchLabel="Watch You’re Fired, Kokko! on YouTube" />
+    </DetailItem>
+    <DetailItem title="3D · One Red Leaf">
+      <p>A dog takes the long way home in a toy-style 3D animation rendered in Blender.</p>
+      <YouTubeVideo id="FR5W5QRDxE4" title="3D · One Red Leaf" watchLabel="Watch One Red Leaf on YouTube" />
+    </DetailItem>
+    <DetailItem title="More examples">
+      <ul>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=kWllmRfA6Mc">Fat Cat — All This Meowney?</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=mzajcNDu3_Y">Friends by Appointment Only</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=FWojTxeMS7I">My Treasure</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=odjPG-rXWD4">백만전자 — Small Ants, Big Plans</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=np-w6gf9HmE">작은 신발 한 켤레</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=nlxFbtB2TRw">One Little Pair of Shoes</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=cGtjcGVv8XQ">Carry the Light</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=fSlrXXQt0Ik">Till Money Means Nothing</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=Ox_wXb2C71Q">천만닉스 — 한 주에 천만 원</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=VukxtLT0QRI">어흥부릉 포크레인</a></li>
+      </ul>
+    </DetailItem>
+  </DetailStack>
+</DetailSection>
+
+<DetailSection label="Takeaways" title="Rendering 3D takes time">
+  <p class="detail-intro">Rendering a full 3D video can take a very long time on a 14-inch MacBook Pro. Render time depends on the scene, resolution, and render settings.</p>
+  <p class="detail-intro"><a class="text-link" href="https://github.com/yongjip/song2mv">View song2mv on GitHub</a></p>
+</DetailSection>
