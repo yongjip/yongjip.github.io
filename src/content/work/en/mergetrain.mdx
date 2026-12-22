@@ -4,7 +4,7 @@ lang: en
 title: "Building mergetrain: A Local Integration Queue for Parallel Coding Agents"
 shortTitle: "mergetrain: Local Integration for Coding Agents"
 description: Built an open-source local queue that combines committed agent branches, tests the result, and keeps the final Git push behind an explicit approval boundary.
-summary: mergetrain turns parallel coding-agent branches into one tested, approval-gated integration workflow that runs on the developer's machine.
+summary: See how mergetrain tests parallel agents’ changes together and how to compare cost per merged task on a fixed budget.
 kind: work
 featured: true
 order: 3
@@ -12,11 +12,11 @@ related:
   - text-to-sql
   - warehouse-optimization
 ogTitle: "Building mergetrain: A Local Integration Queue for Parallel Coding Agents"
-ogDescription: A case study on designing a local-first queue for exact-commit handoff, combined validation, approval-gated atomic pushes, and interrupted-push recovery.
+ogDescription: See how mergetrain tests parallel agents’ changes together and how to compare cost per merged task on a fixed budget.
 status: Public open-source project
 scope: Local integration for Claude Code, Codex, and other coding-agent worktrees.
 publishedAt: "2026-06-28"
-updatedAt: "2026-10-24"
+updatedAt: "2026-12-23"
 facts:
   - label: Product
     value: Six stable CLI verbs with local queue state and no hosted control plane.
@@ -60,6 +60,20 @@ import MetricItem from "../../../components/content/MetricItem.astro";
       <p>Durable markers and audit refs let recovery compare local state with the actual remote outcome after an interrupted atomic push.</p>
     </DetailItem>
   </DetailStack>
+</DetailSection>
+
+<DetailSection id="budget" label="Method" title="How many tasks can you merge on the same budget?">
+  <DetailStack>
+    <DetailItem title="Run independent tasks in parallel">
+      <p>While one session fixes a health check, another improves caching and a third updates the installation guide. Each works at normal speed in its own Git worktree. mergetrain combines the branches, tests them together, and pushes the approved changes in one operation.</p>
+      <p>If Fast or Ultra Fast mode costs extra, parallel sessions may finish more work on the same budget. Each session still spends tokens reading code and resolving conflicts. To compare the two approaches, add up all session charges, including retries and fixes, then divide by the number of tasks merged.</p>
+    </DetailItem>
+    <DetailItem title="What changed in mergetrain’s own repository">
+      <p>In one run, validation took 77 seconds. Repeating the same tests before the push took another 66 seconds. The repository now reuses results for up to 30 minutes when the commits, check settings, and environment match.</p>
+      <p>I also reduced routine CI from 11 operating system and Python combinations to four. All 13 combinations run before release. These figures describe test time and coverage of supported environments. Measuring model costs requires a separate comparison.</p>
+    </DetailItem>
+  </DetailStack>
+  <p class="detail-intro"><a href="https://github.com/yongjip/mergetrain/blob/main/docs/best-practices.md#compare-cost-per-merged-task">Compare cost per merged task</a></p>
 </DetailSection>
 
 <DetailSection label="Results" title="The safety model was tested as behavior, not only as code coverage.">
